@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tantangan 30 Hari Hidup Sehat 💪</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu Burger -->
+<div id="burgerMenu" class="burger-menu">
+  <div id="burgerIcon" class="burger-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div id="menuItems" class="menu-items">
+    <div class="menu-item" id="profilMenu">
+  Profil
+  <div class="submenu">
+    <p>Username: <input type="text" id="menuUsernameInput" placeholder="Masukkan nama panggilanmu"></p>
+    <button id="saveUsernameBtn">Simpan Nama</button>
+    <p><a href="https://linkrekomendasimakanan.com" target="_blank">Rekomendasi Makanan Sehat 🍎</a></p>
+  </div>
+</div>
+    <div class="menu-item" id="temaMenu">
+      Tema Warna
+      <div class="submenu">
+        <label>Warna 1: <input type="color" id="color1"></label><br>
+        <label>Warna 2: <input type="color" id="color2"></label><br>
+        <label>Warna 3: <input type="color" id="color3"></label><br>
+        <button id="saveTheme">Simpan Tema</button>
+      </div>
+    </div>
+    <div class="menu-item" id="feedbackMenu">
+      Kirim Feedback
+      <div class="submenu">
+        <p>Kirim email ke: <a href="mailto:xenaemanuela@gmail.com">xenaemanuela@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Container utama -->
+  <div class="container">
+    <h1>Tantangan 30 Hari Hidup Sehat 💪</h1>
+    
+    <!-- Progress bar -->
+    <div class="progress-bar">
+      <div id="progressFill" class="fill"></div>
+    </div>
+    <p id="progressText">Progress: 0 / 30</p>
+
+    <!-- Tantangan harian -->
+    <div id="challengeContainer" class="challenge-container"></div>
+
+    <!-- Reset button -->
+    <button id="resetBtn" class="reset-btn">🔁 Reset Progress</button>
+  </div>
+
+  <!-- Modal petunjuk / prolog -->
+  <div id="guideModal" class="modal">
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+
+  <!-- Perayaan selesai tantangan -->
+  <div id="celebration" class="celebration">
+    <div class="confetti"></div>
+    <h2>🎉 Selamat! 🎉</h2>
+    <p>Kamu telah menyelesaikan tantangan hari ini. Tetap semangat ya! 💪</p>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
